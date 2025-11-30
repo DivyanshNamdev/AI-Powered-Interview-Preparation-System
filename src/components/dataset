@@ -1,0 +1,570 @@
+[
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is a variable in programming?",
+    "answer": "A variable is a named memory location used to store data values."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is the purpose of a function in programming?",
+    "answer": "A function is a block of code designed to perform a specific task and can be reused in a program."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "Define object-oriented programming (OOP).",
+    "answer": "OOP is a programming paradigm based on the concept of objects containing data and methods."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is an array?",
+    "answer": "An array is a data structure that stores multiple elements of the same type in contiguous memory locations."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is HTML used for?",
+    "answer": "HTML is used to structure and present content on web pages."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain the concept of inheritance in OOP.",
+    "answer": "Inheritance allows one class to acquire the properties and methods of another class."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is the difference between HTTP and HTTPS?",
+    "answer": "HTTPS is a secure version of HTTP that encrypts data using SSL/TLS protocols."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is a REST API?",
+    "answer": "A REST API is an interface that allows communication between systems using standard HTTP methods."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain the concept of recursion.",
+    "answer": "Recursion is a process where a function calls itself until a base condition is met."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is normalization in databases?",
+    "answer": "Normalization is the process of organizing data to reduce redundancy and improve integrity."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain the difference between SQL and NoSQL databases.",
+    "answer": "SQL databases are relational and use structured queries, while NoSQL databases are non-relational and store data in flexible formats."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is polymorphism in OOP?",
+    "answer": "Polymorphism allows methods to perform different tasks based on the object that calls them."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is multithreading in Java?",
+    "answer": "Multithreading allows concurrent execution of two or more threads for maximum CPU utilization."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain the concept of deadlock in operating systems.",
+    "answer": "A deadlock occurs when two or more processes wait indefinitely for resources held by each other."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What are microservices?",
+    "answer": "Microservices is an architectural style that structures an application as a collection of small, loosely coupled services."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is a hash function and where is it used?",
+    "answer": "A hash function converts data into a fixed-size value, commonly used in data retrieval and encryption."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is JavaScript used for?",
+    "answer": "JavaScript is used to add interactivity and dynamic content to web pages."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is the difference between React and Angular?",
+    "answer": "React is a library for building UI components, while Angular is a full-fledged MVC framework."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is Node.js?",
+    "answer": "Node.js is a JavaScript runtime built on Chrome’s V8 engine for server-side applications."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain the concept of big O notation.",
+    "answer": "Big O notation describes the performance or complexity of an algorithm in terms of input size."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is event-driven programming?",
+    "answer": "Event-driven programming is a paradigm where program flow is determined by events like user actions or sensor outputs."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is CSS used for?",
+    "answer": "CSS is used to style and layout web pages including colors, fonts, and spacing."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is an API key?",
+    "answer": "An API key is a unique identifier used to authenticate requests to an API."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain cloud computing.",
+    "answer": "Cloud computing provides computing services like storage and processing power over the internet."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is data encryption?",
+    "answer": "Data encryption is the process of converting readable data into a coded format to protect it from unauthorized access."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "Tell me about yourself.",
+    "answer": "A brief introduction including your education, experience, and career goals."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "Why do you want to join our company?",
+    "answer": "Because the company aligns with my career goals and offers opportunities for growth and learning."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "What are your strengths?",
+    "answer": "My strengths are adaptability, problem-solving, and teamwork."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "Describe a challenging situation you handled successfully.",
+    "answer": "I once managed a team conflict by facilitating communication and finding a mutually beneficial solution."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "Where do you see yourself in 5 years?",
+    "answer": "In a responsible position contributing to the success of the organization while developing my technical and leadership skills."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "What is your greatest weakness?",
+    "answer": "I tend to be a perfectionist, but I am learning to balance quality with efficiency."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "How do you handle criticism?",
+    "answer": "I see criticism as a way to improve myself and make adjustments for better performance."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "Describe your leadership style.",
+    "answer": "I believe in collaborative leadership that encourages participation and accountability among team members."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "Why should we hire you?",
+    "answer": "Because I bring relevant skills, strong motivation, and a learning attitude that can contribute to your organization’s success."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "What motivates you at work?",
+    "answer": "Achieving goals, solving challenges, and contributing to a team motivate me."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "How do you handle pressure or tight deadlines?",
+    "answer": "I prioritize tasks, stay organized, and focus on problem-solving to meet deadlines efficiently."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "What are your career goals?",
+    "answer": "To grow as a software developer and contribute to innovative projects that make an impact."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "What does success mean to you?",
+    "answer": "Success means achieving personal and professional goals while maintaining a positive attitude."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Easy",
+    "question": "If the cost price is ₹100 and profit is 20%, find the selling price.",
+    "answer": "Selling Price = 120."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "A train travels 120 km in 2 hours. Find its speed.",
+    "answer": "Speed = 60 km/h."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "If 12 men can complete a task in 6 days, how many days will 8 men take?",
+    "answer": "8 men will take 9 days to complete the task."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Easy",
+    "question": "Simplify: 25% of 240.",
+    "answer": "25% of 240 = 60."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "The ratio of two numbers is 3:5, and their sum is 80. Find the numbers.",
+    "answer": "The numbers are 30 and 50."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "Find the simple interest on ₹5000 at 10% per annum for 3 years.",
+    "answer": "Simple Interest = ₹1500."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "If the average of 5 numbers is 18, find their total sum.",
+    "answer": "Total sum = 90."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Easy",
+    "question": "Convert 0.75 into a fraction.",
+    "answer": "0.75 = 3/4."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "A man’s salary increases by 10% every year. If his current salary is ₹50000, what will it be after 2 years?",
+    "answer": "Salary after 2 years = ₹60500."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "Find two consecutive odd numbers whose sum is 56.",
+    "answer": "The numbers are 27 and 29."
+  }
+]
+
+[
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is the difference between a compiler and an interpreter?",
+    "answer": "A compiler translates the entire program at once, while an interpreter translates line by line during execution."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What is a variable in programming?",
+    "answer": "A variable is a named memory location used to store data values."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Easy",
+    "question": "What are data types in Python?",
+    "answer": "Common Python data types include int, float, str, list, tuple, dict, and set."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain the concept of inheritance in OOP.",
+    "answer": "Inheritance allows one class to acquire the properties and methods of another class."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is polymorphism in Object-Oriented Programming?",
+    "answer": "Polymorphism allows objects to take on multiple forms, enabling a single interface to represent different data types."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What are REST APIs?",
+    "answer": "REST APIs use HTTP methods to enable communication between client and server applications in a stateless manner."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "Differentiate between SQL and NoSQL databases.",
+    "answer": "SQL databases are relational and use structured schemas, while NoSQL databases are non-relational and flexible."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is the purpose of useEffect in React?",
+    "answer": "useEffect allows you to perform side effects in function components, such as fetching data or updating the DOM."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is the difference between deep copy and shallow copy in Python?",
+    "answer": "A shallow copy copies references of objects, while a deep copy creates completely independent copies."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain event loop in JavaScript.",
+    "answer": "The event loop manages asynchronous operations, allowing JavaScript to handle non-blocking I/O by queuing callbacks."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "How does React's virtual DOM improve performance?",
+    "answer": "The virtual DOM updates only the changed elements in the real DOM, reducing costly re-render operations."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is normalization in databases?",
+    "answer": "Normalization organizes data to minimize redundancy and improve data integrity through structured relationships."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain the concept of multithreading in Python.",
+    "answer": "Multithreading allows concurrent execution of threads but is limited by Python’s GIL for CPU-bound tasks."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "Tell me about yourself.",
+    "answer": "A brief introduction covering your background, education, interests, and career goals."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "Why do you want to work with our company?",
+    "answer": "Because the company’s values, projects, and growth opportunities align with my skills and career aspirations."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "What are your strengths?",
+    "answer": "My key strengths are problem-solving, teamwork, and adaptability."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Easy",
+    "question": "What are your weaknesses?",
+    "answer": "I tend to be overly detail-oriented but am learning to balance precision with efficiency."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "Describe a time when you handled a conflict in a team.",
+    "answer": "I addressed a misunderstanding by facilitating open communication, ensuring mutual respect, and achieving team alignment."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle pressure and deadlines?",
+    "answer": "I stay calm under pressure, prioritize tasks effectively, and break work into manageable parts."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "Where do you see yourself in five years?",
+    "answer": "I see myself growing into a leadership role, contributing to impactful projects and mentoring juniors."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "What motivates you at work?",
+    "answer": "Learning new technologies, solving challenges, and seeing my work create impact motivates me."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "Describe a major failure and how you handled it.",
+    "answer": "I failed an early project due to poor planning, but I learned to set realistic milestones and communicate early."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "How do you deal with team members who are not contributing?",
+    "answer": "I address it constructively by understanding their challenges and encouraging collaboration without confrontation."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "How do you manage multiple priorities?",
+    "answer": "I use task prioritization methods like Eisenhower Matrix to balance urgency and importance."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "What leadership qualities do you possess?",
+    "answer": "I possess decision-making, communication, and motivational leadership skills that help teams perform effectively."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Easy",
+    "question": "If a train travels 60 km in 1 hour, what is its speed in m/s?",
+    "answer": "Speed = (60×1000)/3600 = 16.67 m/s."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Easy",
+    "question": "Simplify: 25% of 200.",
+    "answer": "25% of 200 = 50."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Easy",
+    "question": "If 5x = 20, what is x?",
+    "answer": "x = 4."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "A man buys a pen for ₹50 and sells it for ₹65. Find his profit percentage.",
+    "answer": "Profit% = (15/50) × 100 = 30%."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "Find the simple interest on ₹1000 at 5% for 2 years.",
+    "answer": "SI = (1000×5×2)/100 = ₹100."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "A car travels 120 km in 2 hours. Find its average speed.",
+    "answer": "Speed = 120/2 = 60 km/h."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "If 3 workers complete a task in 6 days, how long will 6 workers take?",
+    "answer": "Work ∝ 1/number of workers ⇒ 3×6 = 6×x ⇒ x = 3 days."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "The average of five numbers is 40. If one number is 50, find the average of the remaining four.",
+    "answer": "Sum = 200 ⇒ Remaining sum = 150 ⇒ Average = 37.5."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "A sum doubles itself in 10 years at simple interest. Find the rate of interest.",
+    "answer": "SI = P ⇒ (P×R×10)/100 = P ⇒ R = 10%."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "If a boat moves downstream at 15 km/h and upstream at 5 km/h, find the speed of the stream.",
+    "answer": "Stream speed = (15−5)/2 = 5 km/h."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Hard",
+    "question": "A can complete a task in 10 days, B in 15 days. Together, how long will they take?",
+    "answer": "Work/day = 1/10 + 1/15 = 1/6 ⇒ 6 days."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain useState in React.",
+    "answer": "useState is a Hook that lets you add state to functional components."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Medium",
+    "question": "What is JSX?",
+    "answer": "JSX is a syntax extension that allows writing HTML inside JavaScript in React."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "What is middleware in Express.js?",
+    "answer": "Middleware functions execute during the request-response cycle and can modify request or response objects."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain the working of JWT Authentication.",
+    "answer": "JWTs securely transmit information between parties as JSON objects, used for verifying user identity."
+  },
+  {
+    "domain": "Technical",
+    "difficulty": "Hard",
+    "question": "How does MongoDB store data?",
+    "answer": "MongoDB stores data in BSON format within collections instead of tables."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "What does teamwork mean to you?",
+    "answer": "Teamwork means collaborating effectively to achieve common goals through communication and support."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "How do you prioritize your tasks?",
+    "answer": "I prioritize based on urgency and impact, using to-do lists and deadlines for tracking progress."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Medium",
+    "question": "Describe your ideal work environment.",
+    "answer": "A positive, collaborative environment that values innovation and personal growth."
+  },
+  {
+    "domain": "HR",
+    "difficulty": "Hard",
+    "question": "What would you do if you disagree with your manager’s decision?",
+    "answer": "I’d express my viewpoint respectfully, provide data to support it, but respect the final decision."
+  },
+  {
+    "domain": "Aptitude",
+    "difficulty": "Medium",
+    "question": "If the cost price of 12 items equals the selling price of 10 items, find the gain percent.",
+    "answer": "Gain% = (2/10) × 100 = 20%."
+  }
+]
+
